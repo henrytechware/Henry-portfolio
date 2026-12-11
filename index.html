@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101a2a">
+  <meta name="description" content="The personal portfolio of Henry — a Physics student, technology enthusiast, developer, and table tennis lover.">
+  <title>Henry | Personal Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <!-- Share preview (WhatsApp, X, Facebook). After you host the site, change og:image to the full address,
+       for example https://yourname.netlify.app/og-image.jpg -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Henry | Personal Portfolio">
+  <meta property="og:description" content="Physics student, technology enthusiast, developer, and table tennis lover.">
+  <meta property="og:image" content="og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      d.classList.add("js");
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "dark" && t !== "light") t = (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+      d.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="features.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Henry home"><span class="brand-mark">H</span><span>𝐇𝐄𝐍𝐑𝐘<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#journey">Journey</a>
+        <a href="#interests">Interests</a>
+        <a href="#favorites">My Favorites</a>
+        <a href="#gallery">Gallery</a>
+        <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true"></span></a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> PERSONAL PORTFOLIO</p>
+          <p class="hero-greeting">Wagwan gng's, I'm</p>
+          <h1>𝐇𝐞𝐧𝐫𝐲<span class="accent">...</span></h1>
+          
+          <br>
+          <h2>Technology enthusiast.<br><span class="muted-heading">Curious by nature.</span></h2>
+          <p class="hero-description">I'm a Physics/Industrial Physics student at Nnamdi Azikiwe University with a passion for technology, coding, building bots, and learning how things work.</p>
+          <p class="hero-typed"><span class="sr-only">Physics student, technology enthusiast, bot builder and web developer.</span><span aria-hidden="true">I'm a <span class="typed-text" data-typed='["Physics student","technology enthusiast","bot builder","web developer","table tennis lover"]'>Physics student</span><span class="typed-cursor"></span></span></p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#about">Discover my story <span aria-hidden="true"></span></a>
+            <a class="button button-quiet" href="#contact">Connect with me</a>
+          </div>
+          <div class="hero-meta">
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img src="assets/images/profile.webp" alt="Henry's profile portrait" class="hero-photo user-photo" data-photo="profile">
+            <div class="photo-placeholder" data-placeholder="profile">
+              <span class="placeholder-initial">H</span>
+              <span class="placeholder-label">YOUR PHOTO HERE</span>
+            </div>
+          </div>
+          <div class="floating-card floating-card-top">
+            <span class="mini-label">FOCUS</span>
+            <strong>Technology</strong>
+          </div>
+          <div class="floating-card floating-card-bottom">
+            
+            <span><strong>Always learning</strong><small>One idea at a time</small></span>
+          </div>
+          <div class="visual-ring ring-one"></div>
+          <div class="visual-ring ring-two"></div>
+        </div>
+      </div>
+      <div class="hero-bottom container">
+        <span>𝐒𝐂𝐈𝐄𝐍𝐂𝐄 · 𝐓𝐄𝐂𝐇𝐍𝐎𝐋𝐎𝐆𝐘 · 𝐒𝐏𝐎𝐑𝐓</span>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container section-grid">
+        <div class="section-intro">
+          <p class="eyebrow">ꕹꕹꕹꕹ 𝐀𝐁𝐎𝐔𝐓 𝐌𝐄 ꕹꕹꕹꕹ</p>
+          <h2>A little about<br><span class="serif-accent">who I am.</span></h2>
+        </div>
+        <div class="about-content">
+          <p class="lead">I'm an ambivert with a curious mind and a strong interest in the way technology shapes the world around us.</p>
+          <p>I enjoy exploring ideas, writing code, developing bots, and building for the web. I'm equally enthusiastic about sports, especially table tennis, and I value opportunities to learn something new.</p>
+          <p>This website is my personal corner of the internet - a place to share my interests, education, projects, and progress as I keep growing.</p>
+          <div class="traits">
+            <div class="trait"><span class="trait-number"></span><span>Curious thinker</span></div>
+            <div class="trait"><span class="trait-number"></span><span>Technology-minded</span></div>
+            <div class="trait"><span class="trait-number"></span><span>Always improving</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="skills-strip" id="skills" aria-labelledby="skillsTitle">
+      <div class="container">
+        <p class="eyebrow" id="skillsTitle">ꕹꕹꕹꕹ 𝐒𝐊𝐈𝐋𝐋𝐒 𝐀𝐍𝐃 𝐓𝐎𝐎𝐋𝐒 ꕹꕹꕹꕹ</p>
+        <div class="skill-groups">
+          <div class="skill-group"><h3>Web</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+          <div class="skill-group"><h3>Bots and backend</h3><ul><li>Node.js</li><li>grammY</li><li>Telegram Bot API</li><li>MySQL</li></ul></div>
+          <div class="skill-group"><h3>Science and thinking</h3><ul><li>Physics</li><li>Problem-solving</li><li>Automation</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <p class="eyebrow">ꕹꕹꕹꕹ 𝐄𝐃𝐔𝐂𝐀𝐓𝐎𝐎𝐍 ꕹꕹꕹꕹ</p>
+            <h2>Learning today.<br><span class="serif-accent">Building tomorrow.</span></h2>
+          </div>
+          <p class="section-side-note">My academic journey gives me a foundation for curiosity, problem-solving, and understanding the world through science.</p>
+        </div>
+        <article class="education-card">
+          <div class="education-image-wrap">
+            <img src="assets/images/school.webp" alt="Nnamdi Azikiwe University campus" class="user-photo" data-photo="school">
+            <div class="photo-placeholder photo-placeholder-wide" data-placeholder="school">
+              <span class="placeholder-initial">𝗡𝗻𝗮𝗺𝗱𝗶 𝗔𝘇𝗶𝗸𝗶𝘄𝗲 𝗨𝗻𝗶𝘃𝗲𝗿𝘀𝗶𝘁𝘆, 𝗔𝘄𝗸𝗮.</span>
+              <span class="placeholder-label">ADD A CAMPUS PHOTO</span>
+            </div>
+          </div>
+          <div class="education-details">
+            <span class="card-kicker">𝐂𝐔𝐑𝐑𝐄𝐍𝐓 𝐄𝐃𝐔𝐂𝐀𝐓𝐈𝐎𝐍</span>
+            <h3>Nnamdi Azikiwe University</h3>
+            <p class="education-location">Awka, Anambra State, Nigeria</p>
+            <div class="education-divider"></div>
+            <div class="education-info">
+              <div><span class="info-label">𝐅𝐈𝐄𝐋𝐃 𝐎𝐅 𝐒𝐓𝐔𝐃𝐘</span><strong>Physics / Industrial Physics</strong></div>
+              <div><span class="info-label">STATUS</span><strong><span class="status-dot"></span> 100 𝐋𝐞𝐯𝐞𝐥</strong></div>
+            </div>
+            <p class="education-note">Interested in science, practical problem-solving, and the connections between technology and everyday life.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <p class="eyebrow">ꕹꕹꕹꕹ 𝐌𝐘 𝐉𝐎𝐔𝐑𝐍𝐄𝐘 ꕹꕹꕹꕹ</p>
+            <h2>One step at a time, <span class="serif-accent">still moving.</span></h2>
+          </div>
+          <p class="section-side-note">A short look at how curiosity turned into code, bots, and a physics degree.</p>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item"><span class="timeline-step">CHAPTER 01</span><div><h3>Curious about how things work</h3><p>It started with questions: why things move, how machines run, and what happens behind the screen.</p></div></li>
+          <li class="timeline-item"><span class="timeline-step">CHAPTER 02</span><div><h3>Discovered code and the web</h3><p>Learning HTML, CSS, and JavaScript made it possible to turn ideas into things people can open and use.</p></div></li>
+          <li class="timeline-item"><span class="timeline-step">CHAPTER 03</span><div><h3>Started building bots</h3><p>Moved into Node.js and Telegram bots with grammY, covering moderation tools, games, and databases.</p></div></li>
+          <li class="timeline-item"><span class="timeline-step">CHAPTER 04</span><div><h3>Studying Physics at UNIZIK</h3><p>Building a scientific foundation at Nnamdi Azikiwe University while keeping technology close.</p></div></li>
+          <li class="timeline-item timeline-item-next"><span class="timeline-step">NEXT</span><div><h3>Always learning</h3><p>More projects, better tools, and one new idea at a time.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section interests-section" id="interests">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <p class="eyebrow">ꕹꕹꕹꕹ 𝐈𝐍𝐓𝐄𝐑𝐄𝐒𝐓𝐒 𝐀𝐍𝐃 𝐇𝐎𝐁𝐁𝐈𝐄𝐒 ꕹꕹꕹꕹ</p>
+            <h2>Things that keeps me <span class="serif-accent">inspired.</span></h2>
+          </div>
+          <p class="section-side-note">A mix of technical creativity, active play, and the satisfaction of discovering something new.</p>
+        </div>
+        <div class="interest-grid swipe-track" aria-label="Interests and hobbies. Swipe sideways to explore each card.">
+          <article class="interest-card interest-card-featured">
+            <div class="interest-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M17 13 7 24l10 11M31 13l10 11-10 11M28 8 20 40"/></svg></div>
+            <h3>𝗖𝗢𝗗𝗜𝗡𝗚 𝗔𝗡𝗗 𝗪𝗘𝗕 𝗗𝗘𝗩𝗘𝗟𝗢𝗣𝗠𝗘𝗡𝗧</h3>
+            <p>Turning ideas into useful digital experiences, learning new tools, and creating websites that solve real problems.</p>
+            <span class="interest-tag">CREATIVE TECHNOLOGY</span>
+          </article>
+          <article class="interest-card">
+            <div class="interest-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="8" y="14" width="32" height="23" rx="4"/><path d="M17 14V9h14v5M16 24h7M19.5 20.5v7M30 23h.1M34 28h.1"/></svg></div>
+            <h3>𝗕𝗨𝗜𝗟𝗗𝗜𝗡𝗚 𝗕𝗢𝗧𝗦</h3>
+            <p>Experimenting with automation and bot development to make digital tasks easier and more efficient.</p>
+            <span class="interest-tag">AUTOMATION</span>
+          </article>
+          <article class="interest-card">
+            <div class="interest-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M7 24h34M24 7c5 5 7 11 7 17s-2 12-7 17M24 7c-5 5-7 11-7 17s2 12 7 17"/></svg></div>
+            <h3>𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚 𝗡𝗘𝗪 𝗧𝗛𝗜𝗡𝗚𝗦</h3>
+            <p>Staying open to fresh ideas, expanding my skills, and finding new ways to understand the world.</p>
+            <span class="interest-tag">CONTINUOUS GROWTH</span>
+          </article>
+          <article class="interest-card interest-card-sport">
+            <div class="interest-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="19" cy="18" r="10"/><path d="M12 11c4 5 9 10 14 14M27 10 11 26M28 27l7 7M31 24l7 7M35 34l-4 4M8 38h13"/></svg></div>
+            <h3>𝗦𝗣𝗢𝗥𝗧𝗦</h3>
+            <p>I enjoy sports for the focus, strategy, energy, and sense of challenge they bring.</p>
+            <span class="interest-tag">SPORT and STRATEGY</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section favorites-section" id="favorites">
+      <div class="container">
+        <div class="section-heading-row favorites-heading">
+          <div>
+            <p class="eyebrow">ꕹꕹꕹꕹ 𝐏𝐄𝐑𝐒𝐎𝐍𝐀𝐋 𝐏𝐈𝐂𝐊𝐒 ꕹꕹꕹꕹ</p>
+            <h2>My favorite <span class="serif-accent">things.</span></h2>
+          </div>
+          <p class="section-side-note">A little collection of the things, people, places, and ideas I enjoy most. Swipe or scroll sideways to explore.</p>
+        </div>
+        <div class="favorites-carousel swipe-track" id="favoritesCarousel" aria-label="My favorite things carousel. Swipe sideways to explore each card" tabindex="0">
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/color.webp" alt="Illustration for Black" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index"></span><h3>Black</h3><p>A clean, bold favorite color.</p></div>
+          </article>
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/food.webp" alt="Illustration for Rice and Beans" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index">02 / FAVORITE</span><h3>Rice and Beans</h3><p>A classic, satisfying meal.</p></div>
+          </article>
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/drink.webp" alt="Illustration for Budweiser" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index"></span><h3>Budweiser</h3><p>Listed as a personal favourite.</p></div>
+          </article>
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/series.webp" alt="Illustration for Merlin" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index">Favorite movie</span><h3>Merlin</h3><p>Fantasy, magic, and adventure.</p></div>
+          </article>
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/sport.webp" alt="Illustration for Table Tennis" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index">Favorite Sports</span><h3>Table Tennis</h3><p>Fast reactions and smart placement.</p></div>
+          </article>
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/game.webp" alt="Illustration for Pro Evolution Soccer (PES)" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index">Favorite game</span><h3>Pro Evolution Soccer (PES)</h3><p>Football gaming and match-day fun.</p></div>
+          </article>
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/club.webp" alt="Illustration for FC Barcelona" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index">Favorite football Club</span><h3>FC Barcelona</h3><p>Pride, football, and iconic colours.</p></div>
+          </article>
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/ai.webp" alt="Illustration for Artificial Intelligence" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index"></span><h3>Artificial Intelligence</h3><p>Technology that keeps opening new possibilities.</p></div>
+          </article>
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/coding.webp" alt="Illustration for Coding" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index"></span><h3>Coding</h3><p>Building ideas into working digital experiences.</p></div>
+          </article>
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/travel.webp" alt="Illustration for The Seven Wonders of the World" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index"></span><h3>The Seven Wonders of the World</h3><p>A dream to visit each wonder one by one.</p></div>
+          </article>
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/quote.webp" alt="Illustration for “Love is the Ultimate!”" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index">Favorite Quote</span><h3>“Love is the Ultimate!”</h3><p>A personal motto.</p></div>
+          </article>
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/song.webp" alt="Illustration for Someone You Loved" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index">Favorite song</span><h3>Someone You Loved</h3><p>Lewis Capaldi.</p></div>
+          </article>
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/messi.webp" alt="Illustration for Lionel Messi" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index"></span><h3>Lionel Andres Messi</h3><p>Favourite football player.</p></div>
+          </article>
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/wang.webp" alt="Illustration for Wang Chuqin" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index"></span><h3>Wang Chuqin</h3><p>Favourite table tennis player.</p></div>
+          </article>
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/nishida.webp" alt="Illustration for Yuji Nishida" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index"></span><h3>Yuji Nishida</h3><p>Favourite volleyball player.</p></div>
+          </article>
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/curry.webp" alt="Illustration for Stephen Curry" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index"></span><h3>Stephen Curry</h3><p>Favourite basketball player.</p></div>
+          </article>
+          <article class="favorite-card">
+            <div class="favorite-art"><img src="assets/favorites/passion.webp" alt="Illustration for Technology" loading="lazy"></div>
+            <div class="favorite-card-copy"><span class="favorite-index">Favorite Innovation</span><h3>Technology</h3><p>A passion for learning, creating, and solving problems.</p></div>
+          </article>
+        </div>
+        <p class="carousel-hint"><span aria-hidden="true">↔</span> Swipe, drag, or use the trackpad. Auto-slide pauses while you interact and resumes after you stop.</p>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-heading-row gallery-heading">
+          <div>
+            <p class="eyebrow">ꕹꕹꕹꕹ 𝐏𝐇𝐎𝐓𝐎 𝐉𝐎𝐔𝐑𝐍𝐀𝐋 ꕹꕹꕹꕹ</p>
+            <h2>My world,<br><span class="serif-accent">in pictures.</span></h2>
+          </div>
+          <p class="section-side-note">A visual journal of personal interests, education, and technology.</p>
+        </div>
+        <div class="gallery-grid swipe-track gallery-swipe-track" aria-label="Photo gallery. Swipe sideways to explore each photo.">
+          <button class="gallery-item gallery-large" data-gallery="profile" aria-label="View personal portrait">
+            <img src="assets/images/profile.webp" alt="Henry's portrait" class="user-photo" data-photo="profile">
+            <div class="photo-placeholder" data-placeholder="profile"><span class="placeholder-initial">H</span><span class="placeholder-label">YOUR PORTRAIT</span></div>
+            <span class="gallery-caption"><span>01</span> Portrait</span>
+          </button>
+          <button class="gallery-item" data-gallery="school" aria-label="View university photo">
+            <img src="assets/images/school.webp" alt="University campus" class="user-photo" data-photo="school">
+            <div class="photo-placeholder" data-placeholder="school"><span class="placeholder-initial">U</span><span class="placeholder-label">CAMPUS PHOTO</span></div>
+            <span class="gallery-caption"><span>02</span> University</span>
+          </button>
+          <button class="gallery-item" data-gallery="hobby" aria-label="View hobby photo">
+            <img src="assets/images/hobby.webp" alt="A photo representing a hobby" class="user-photo" data-photo="hobby">
+            <div class="photo-placeholder" data-placeholder="hobby"><span class="placeholder-initial">03</span><span class="placeholder-label">ADD A HOBBY PHOTO</span></div>
+            <span class="gallery-caption"><span>03</span> Hobbies</span>
+          </button>
+          <button class="gallery-item" data-gallery="technology" aria-label="View technology photo">
+            <img src="assets/images/technology.webp" alt="A photo representing technology and coding" class="user-photo" data-photo="technology">
+            <div class="photo-placeholder" data-placeholder="technology"><span class="placeholder-initial">04</span><span class="placeholder-label">ADD A TECH PHOTO</span></div>
+            <span class="gallery-caption"><span>04</span> Technology</span>
+          </button>
+        </div>
+        <p class="gallery-help">Swipe or scroll sideways to explore the gallery. Tap a loaded photo to view it larger.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-panel">
+        <div class="contact-left">
+          <div class="contact-copy">
+            <p class="eyebrow">ꕹꕹꕹꕹ 𝐆𝐄𝐓 𝐈𝐍 𝐓𝐎𝐔𝐂𝐇 ꕹꕹꕹꕹ</p>
+            <h2>Let's connect <span class="serif-accent">and share ideas.</span></h2>
+            <p>Interested in technology, development, sports, or exchanging ideas? Send me a message or find me through one of the links below.</p>
+          </div>
+          <div class="social-links">
+            <a href="https://wa.me/message/+2349127523265" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><span class="social-arrow" aria-hidden="true"></span></a>
+            <a href="https://www.facebook.com/profile.php?id=61593602237834" target="_blank" rel="noopener noreferrer"><span>Facebook</span><span class="social-arrow" aria-hidden="true"></span></a>
+            <a href="https://x.com/Henry_tech01" target="_blank" rel="noopener noreferrer"><span>X / Twitter</span><span class="social-arrow" aria-hidden="true"></span></a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3 class="form-title">Send a message</h3>
+          <div class="field"><label for="cfName">Your name</label><input id="cfName" name="name" type="text" autocomplete="name" placeholder="Ada Okafor" required maxlength="80"><span class="field-error" id="cfNameErr" role="alert"></span></div>
+          <div class="field"><label for="cfEmail">Email address</label><input id="cfEmail" name="email" type="email" autocomplete="email" placeholder="name@example.com" required maxlength="120"><span class="field-error" id="cfEmailErr" role="alert"></span></div>
+          <div class="field"><label for="cfMessage">Message</label><textarea id="cfMessage" name="message" rows="5" placeholder="What would you like to talk about?" required maxlength="2000"></textarea><span class="field-error" id="cfMessageErr" role="alert"></span></div>
+          <div class="hp-field" aria-hidden="true"><label for="cfWebsite">Leave this field empty</label><input id="cfWebsite" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+          <button class="button button-primary form-submit" type="submit" id="cfSubmit"><span class="submit-label">Send message</span> <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="cfStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">H</span><span>𝐇𝐄𝐍𝐑𝐘<span class="brand-dot">.</span></span></a>
+      <p>A personal space for learning, creating, and growing.</p>
+      <span class="copyright">© <span id="year"></span> Henry. All rights reserved.</span>
+    </div>
+  </footer>
+
+
+  <div class="favorite-detail-modal" id="favoriteDetailModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="favoriteDetailTitle">
+    <div class="favorite-detail-backdrop" data-favorite-close></div>
+    <section class="favorite-detail-panel" role="document">
+      <button class="favorite-detail-close" type="button" data-favorite-close aria-label="Close favorite details">×</button>
+      <img class="favorite-detail-image" id="favoriteDetailImage" src="" alt="">
+      <div class="favorite-detail-content">
+        <p class="eyebrow" id="favoriteDetailCategory">FAVORITE DETAILS</p>
+        <h2 id="favoriteDetailTitle"></h2>
+        <p class="favorite-detail-summary" id="favoriteDetailSummary"></p>
+        <div class="favorite-detail-facts" id="favoriteDetailFacts"></div>
+        <p class="favorite-detail-note" id="favoriteDetailNote"></p>
+      </div>
+    </section>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Photo viewer">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close photo viewer">×</button>
+    <img id="lightboxImage" src="" alt="">
+    <p id="lightboxCaption"></p>
+  </div>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+  <script src="features.js"></script>
+</body>
+</html>
